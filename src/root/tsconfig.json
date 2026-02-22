@@ -1,0 +1,16 @@
+{
+    "include": [
+        "ts/*.ts"
+    ],
+    "exclude": [
+        "js"
+    ],
+    "compilerOptions": {
+        "rootDir": "ts",
+        "outDir": "js",
+        "module": "node16",
+        "moduleResolution": "node16",
+        "target": "es2015",
+        "composite": true
+    }
+}

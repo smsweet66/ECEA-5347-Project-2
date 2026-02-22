@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <script src="http://code.jquery.com/jquery.min.js"></script>
+    <script type="text/javascript" src="{{ static_url('js/script.js') }}"></script>
+</head>
+
+<body>
+    <table>
+        <tr>
+            <td>
+                <input type="number" id="temperature_alarm" name="temperature_alarm"
+                    placeholder="Temperature Alarm Value" pattern="[0-9]*(?:\.[0-9]+)?">
+            </td>
+            <td>
+                <p id="temperature_alarm_output">Temperature is Nominal</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <input type="number" id="humidity_alarm" name="humidity_alarm" placeholder="Humidity Alarm Value"
+                    pattern="[0-9]*(?:\.[0-9]+)?">
+            </td>
+            <td>
+                <p id="humidity_alarm_output">Humidity is Nominal</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <table>
+                    <tr>
+                        <td><button type="button" id="shutdown_button">Shutdown</button></td>
+                    </tr>
+                    <tr>
+                        <td><button type="button" id="temperature_format_button">Change Temperature Format</button></td>
+                    </tr>
+                    <tr>
+                        <td><button type="button" id="one_reading_button">Take One Reading</button></td>
+                    </tr>
+                    <tr>
+                        <td><button type="button" id="ten_readings_button">Take Ten Readings</button></td>
+                    </tr>
+                    <tr>
+                        <td><button type="button" id="statistics_button">View Statistics</button></td>
+                    </tr>
+                </table>
+            </td>
+            <td>
+                <div id="display_none">
+                    <h1>No Command in progress</h1>
+                </div>
+                <div id="one_reading" hidden>
+                    <h1>Sensor Reading</h1>
+                    <pre id="one_reading_text"></pre>
+                </div>
+                <div id="ten_readings" hidden>
+                    <h1>Sensor Readings</h1>
+                    <canvas id="ten_readings_chart"></canvas>
+                </div>
+                <div id="statistics" hidden>
+                    <h1>Sensor Reading Statistics</h1>
+                    <pre id="statistics_text"></pre>
+                </div>
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>

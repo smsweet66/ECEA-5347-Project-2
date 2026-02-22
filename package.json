@@ -1,0 +1,13 @@
+{
+  "type": "module",
+  "devDependencies": {
+    "@types/jquery": "^3.5.33"
+  },
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "esbuild": "^0.27.3"
+  },
+  "scripts": {
+    "build": "esbuild src/root/js/root.js --bundle --outfile=src/root/js/script.js"
+  }
+}
